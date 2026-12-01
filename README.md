@@ -1,4 +1,4 @@
-# Battle Brothers 日本語対応Mod
+# Battle Brothers 日本語対応MOD
 
 Battle Brothersのメニュー、イベント、契約、アイテム、パークなどを日本語で表示するMODです。日本語フォントも同梱しています。
 
