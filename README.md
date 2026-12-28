@@ -2,6 +2,12 @@
 
 Battle Brothersのメニュー、イベント、契約、アイテム、パークなどを日本語で表示するMODです。日本語フォントも同梱しています。
 
+> **日本語の文字を大きくするには**
+>
+> イベント本文やツールチップ、戦闘ログなど、12項目の文字サイズを個別に調整できます。
+>
+> ゲームのメニューで「MOD設定」→「Battle Brothers Japanese Translation」→「文字サイズ」を開きます。大きくしたい項目のスライダーを右に動かし、「保存」を押してください。
+
 <img src="https://github.com/user-attachments/assets/27e6baae-47ff-45af-bfba-421c88b731f3" width="680" alt="日本語の名前と肩書を入力するゲーム画面">
 
 ## ダウンロード
